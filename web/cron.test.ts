@@ -14,6 +14,7 @@ const CASES: [string, string, string?][] = [
   ["0 8 * * *", "Every day at 8:00"],
   ["30 7 * * *", "Every day at 7:30"],
   ["0 8,13 * * *", "Every day at 8:00 and 13:00"],
+  ["0 9,17 * * *", "Every day at 9:00 and 17:00"],
   ["0 8,12,16 * * *", "Every day at 8:00, 12:00 and 16:00"],
   ["0 9 * * 1-5", "Every weekday at 9:00"],
   ["0 9 * * 6,0", "Every weekend day at 9:00"],
